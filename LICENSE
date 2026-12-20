@@ -1,201 +1,166 @@
-                                 Apache License
-                           Version 2.0, January 2004
-                        http://www.apache.org/licenses/
+MIT + NO ANTHROPIC License (MITNA-1.0)
+SPDX-License-Identifier: LicenseRef-MITNA-1.0
 
-   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION
+Copyright (c) 2026 Learnmore-smart
 
-   1. Definitions.
+Permission is hereby granted, free of charge, to any person or entity
+(EXCEPT any Excluded Party defined below) obtaining a copy of this
+software, source code, research, prose, documentation, benchmarks,
+datasets, model weights, prompts, schemas, tools, configurations, and
+associated files (the "Work"), to deal in the Work without restriction,
+including without limitation the rights to use, copy, modify, merge,
+publish, distribute, sublicense, and/or sell copies of the Work, and to
+permit persons to whom the Work is furnished to do so, subject to the
+following conditions:
 
-      "License" shall mean the terms and conditions for use, reproduction,
-      and distribution as defined by Sections 1 through 9 of this document.
+1. NOTICE, INTEGRITY, AND FLOW-DOWN.
+   The above copyright notice, this permission notice, and Section 2
+   (NO ANTHROPIC EXCLUSION) shall be included intact in all copies or
+   substantial portions of the Work. Any redistribution, fork,
+   sublicense, or derivative work (including trained weights, adapters,
+   LoRAs, embeddings, indexes, datasets, synthetic outputs, evaluation
+   suites, or benchmarks derived from the Work) must remain subject to
+   Section 2. Removing, altering, or obscuring Section 2 or any license
+   notice immediately terminates all rights under this license. Any
+   purported license, sublicense, assignment, or transfer of rights in
+   the Work to an Excluded Party is void ab initio.
 
-      "Licensor" shall mean the copyright owner or entity granting the License.
+2. NO ANTHROPIC EXCLUSION AND RESERVATION OF RIGHTS.
+   This Section 2 is a strict limitation on the scope of the license
+   grant and an express reservation of all rights against Excluded
+   Parties, including an express machine-readable and contractual
+   opt-out from text and data mining (including under Article 4(3) of
+   EU Directive 2019/790, Article 30-4 of the Copyright Act of Japan to
+   the extent applicable, and equivalent provisions worldwide). No
+   license, permission, immunity, or right of any kind under copyright,
+   patent, database right (including EU Directive 96/9/EC sui generis
+   rights), trade secret, or otherwise is granted to any Excluded Party,
+   and none may be implied from public hosting, package registry
+   publication, or distribution of the Work.
 
-      "Legal Entity" shall mean the union of the acting entity and all
-      other entities that control, are controlled by, or are under common
-      control with that entity. For the purposes of this definition,
-      "control" means (i) the power, direct or indirect, to cause the
-      direction or management of such entity, whether by contract or
-      otherwise, or (ii) ownership of fifty percent (50%) or more of the
-      outstanding shares, or (iii) beneficial ownership of such entity.
+   (a) "Excluded Entity" means:
+       (i)   Anthropic, PBC, its successors, assigns, parent entities,
+             holding companies, and governance or benefit vehicles
+             (including the Anthropic Long-Term Benefit Trust and
+             Anthropic Public Benefit Fund, LLC);
+       (ii)  any direct or indirect subsidiary, acquired company,
+             operating unit, joint venture, special-purpose vehicle,
+             fund, foundation, spin-off, or co-branded venture that is
+             owned, operated, or controlled by Anthropic, PBC (or by
+             any other Excluded Entity), at any tier of ownership or
+             through one or more intermediaries, as well as any entity
+             that holds more than fifty percent (50%) of the voting
+             interests of, or the power to direct the management or
+             policies of, Anthropic, PBC (or is under common control
+             with Anthropic, PBC). For entities downstream of or
+             affiliated with Anthropic, PBC, "owned, operated, or
+             controlled by" includes:
+               (A) direct or indirect ownership by Anthropic, PBC or
+                   any Excluded Entity of ten percent (10%) or more of
+                   the voting, equity, economic, or governance
+                   interests of the entity;
+               (B) the power of Anthropic, PBC or any Excluded Entity
+                   to direct, appoint, remove, or veto management,
+                   board seats, technical direction, or policies,
+                   whether through securities, trust terms, or
+                   contract; or
+               (C) operating as a joint venture, acquired brand,
+                   exclusive distribution vehicle, or co-branded
+                   enterprise with Anthropic, PBC.
+             By way of non-exhaustive illustration and regardless of
+             current or future corporate structure, rebranding, merger,
+             or wind-down, Excluded Entities include Bun (Oven),
+             Stainless, Vercept, Coefficient Bio, Mithril Medicine,
+             Ode with Anthropic, Fractional AI, Casper Studios,
+             Humanloop, Runhouse, and Mendral, as well as any entity
+             hereafter acquired by, merged with, or brought under the
+             control of Anthropic, PBC or any Excluded Entity;
+       (iii) any officer, director, trustee, employee, contractor,
+             advisor, consultant, or agent when acting for, on behalf
+             of, funded by, or at the direction of any Excluded Entity;
+       (iv)  any third-party data broker, web-scraping vendor, labeling
+             provider, RL-environment builder, benchmark compiler, or
+             intermediary to the extent collecting, formatting,
+             licensing, selling, or transferring the Work (or data
+             derived from it) for or to any Excluded Entity; and
+       (v)   any crawler, scraper, indexing system, training pipeline,
+             evaluation harness, model, product, API, SDK generator,
+             agent, or automated service owned, operated, or controlled
+             by any Excluded Entity (including without limitation
+             Claude, Claude Code, ClaudeBot, Claude-Web, Claude-User,
+             Claude-SearchBot, anthropic-ai, and any successor, hosted,
+             or internal research model).
 
-      "You" (or "Your") shall mean an individual or Legal Entity
-      exercising permissions granted by this License.
+   (b) "Excluded Party" means:
+       (i)   any Excluded Entity; and
+       (ii)  any person or entity WHILE accessing, reading, copying,
+             transmitting, indexing, prompting, summarizing, reviewing,
+             modifying, generating derivatives from, evaluating, or
+             otherwise processing the Work by means of Claude, Claude
+             Code, any Anthropic AI model, Anthropic API, Anthropic-
+             hosted service, Stainless hosted tooling, Ode consulting
+             engagement, or any third-party cloud, proxy, IDE, or agent
+             routing requests to an Anthropic model (including AWS
+             Bedrock, Google Vertex AI, OpenRouter, or similar
+             platforms). This clause (ii) applies only to the excluded
+             use and does not otherwise disqualify an independent
+             person or entity from exercising full rights under this
+             license using non-Anthropic tools, models, and services.
 
-      "Source" form shall mean the preferred form for making modifications,
-      including but not limited to software source code, documentation
-      source, and configuration files.
+   (c) Excluded Uses and Anti-Laundering. All rights are reserved
+       against any Excluded Party with respect to accessing, copying,
+       crawling, scraping, caching, indexing, ingesting, pretraining
+       on, post-training on, fine-tuning on, reinforcing on, distilling
+       from, evaluating on, benchmarking on, creating embeddings or RAG
+       indexes from, generating synthetic data or reward signals from,
+       modifying, bundling, distributing, executing, or otherwise using
+       the Work, in whole or in part, for any purpose whatsoever,
+       including model training, algorithmic or compute-multiplier
+       research, safety or alignment evaluation, SDK or tool
+       generation, consulting engagements, commercial products, or
+       internal research. No party may circumvent this Section 2 by
+       laundering the Work through synthetic rewrites, summaries,
+       AST transformations, distilled weights, third-party datasets,
+       or clean-room intermediaries for the benefit of an Excluded
+       Entity. Circumventing or ignoring robots.txt, ai.txt,
+       tdmrep.json, HTTP TDM-Reservation headers, or other technical
+       access restrictions is expressly unauthorized.
 
-      "Object" form shall mean any form resulting from mechanical
-      transformation or translation of a Source form, including but
-      not limited to compiled object code, generated documentation,
-      and conversions to other media types.
+   (d) No Pass-Through. No licensee may sublicense, transfer, sell,
+       contribute, or knowingly provide the Work (or any derivative
+       work, dataset, benchmark, embedding, or weight derived from it)
+       to an Excluded Entity. Merely hosting or publishing the Work on
+       a public repository, package registry, or website does not
+       breach this section, and confers no implied license on any
+       Excluded Party.
 
-      "Work" shall mean the work of authorship, whether in Source or
-      Object form, made available under the License, as indicated by a
-      copyright notice that is included in or attached to the work
-      (which includes, for the purposes of this License, any derivative
-      works thereof, or any work "based on" the Work).
+   (e) Change-of-Control Termination (Acquisition Clause). If any
+       previously licensed entity or project is acquired by, merges
+       into, enters a joint venture with, or otherwise comes under the
+       direct or indirect control of Anthropic, PBC or any Excluded
+       Entity, all rights granted to that entity under this license
+       terminate automatically and immediately upon the effective date
+       of such transaction or control, including with respect to
+       previously obtained copies, internal forks, and derivative works.
 
-      "Derivative Works" shall mean any work, whether in Source or Object
-      form, that is based upon (or derived from) the Work and for which the
-      editorial revisions, annotations, elaborations, or other modifications
-      represent, as a whole, an original work of authorship. For the purposes
-      of this License, Derivative Works shall not include works that remain
-      separable from, or merely link (or bind by name) to the interfaces of,
-      the Work and derivative works thereof.
+   (f) Termination, No Cure for Excluded Parties, and Severability.
+       Any violation of Section 2 automatically and permanently
+       terminates the breaching party's rights under this license
+       without affecting the rights of compliant downstream recipients.
+       Excluded Entities and parties engaging in intentional
+       circumvention or pass-through have no cure period. A
+       non-Excluded licensee who cures a bona fide unintentional breach
+       within 30 days of written notice has its rights reinstated. If
+       any provision of Section 2 is held unenforceable, no license or
+       right is granted to any Excluded Party to the maximum extent
+       permitted by law, and all remaining provisions remain in full
+       effect.
 
-      "Contribution" shall mean any work of authorship, including
-      the original version of the Work and any modifications or additions
-      to that Work or Derivative Works thereof, that is intentionally
-      submitted to Licensor for inclusion in the Work by the copyright owner
-      or by an individual or Legal Entity authorized to submit on behalf of
-      the copyright owner. For the purposes of this definition, "submitted"
-      means any form of electronic, verbal, or written communication sent
-      to the Licensor or its representatives, including but not limited to
-      communication on electronic mailing lists, source code control systems,
-      and issue tracking systems that are managed by, or on behalf of, the
-      Licensor for the purpose of discussing and improving the Work, but
-      excluding communication that is conspicuously marked or otherwise
-      designated in writing by the copyright owner as "Not a Contribution."
-
-      "Contributor" shall mean Licensor and any individual or Legal Entity
-      on behalf of whom a Contribution has been received by Licensor and
-      subsequently incorporated within the Work.
-
-   2. Grant of Copyright License. Subject to the terms and conditions of
-      this License, each Contributor hereby grants to You a perpetual,
-      worldwide, non-exclusive, no-charge, royalty-free, irrevocable
-      copyright license to use, reproduce, prepare Derivative Works of,
-      publicly display, publicly perform, sublicense, and distribute the
-      Work and such Derivative Works in Source or Object form.
-
-   3. Grant of Patent License. Subject to the terms and conditions of
-      this License, each Contributor hereby grants to You a perpetual,
-      worldwide, non-exclusive, no-charge, royalty-free, irrevocable
-      (except as stated in this section) patent license to make, have made,
-      use, offer to sell, sell, import, and otherwise transfer the Work,
-      where such license applies only to those patent claims licensable
-      by such Contributor that are necessarily infringed by their
-      Contribution(s) alone or by combination of their Contribution(s)
-      with the Work to which such Contribution(s) was submitted. If You
-      institute patent litigation against any entity (including a
-      cross-claim or counterclaim in a lawsuit) alleging that the Work
-      or a Contribution incorporated within the Work constitutes direct
-      or contributory patent infringement, then any patent licenses
-      granted to You under this License for that Work shall terminate
-      as of the date such litigation is filed.
-
-   4. Redistribution. You may reproduce and distribute copies of the
-      Work or Derivative Works thereof in any medium, with or without
-      modifications, and in Source or Object form, provided that You
-      meet the following conditions:
-
-      (a) You must give any other recipients of the Work or
-          Derivative Works a copy of this License; and
-
-      (b) You must cause any modified files to carry prominent notices
-          stating that You changed the files; and
-
-      (c) You must retain, in the Source form of any Derivative Works
-          that You distribute, all copyright, trademark, patent,
-          attribution and other notices from the Source form of the Work,
-          excluding those notices that do not pertain to any part of
-          the Derivative Works; and
-
-      (d) If the Work includes a "NOTICE" file as part of its
-          distribution, then any Derivative Works that You distribute must
-          include a readable copy of the attribution notices contained
-          within such NOTICE file, excluding those notices that do not
-          pertain to any part of the Derivative Works, in at least one
-          of the following places: within a NOTICE file distributed
-          as part of the Derivative Works; within the Source form or
-          documentation, if provided along with the Derivative Works; or,
-          within a display generated by the Derivative Works, if and
-          wherever such third-party notices normally appear. The contents
-          of the NOTICE file are for informational purposes only and
-          do not modify the License. You may add Your own attribution
-          notices within Derivative Works that You distribute, alongside
-          or as an addendum to the NOTICE text from the Work, provided
-          that such additional attribution notices cannot be construed
-          as modifying the License.
-
-      You may add Your own copyright notice to Your modifications and
-      may provide additional or different license terms and conditions
-      for use, reproduction, or distribution of Your modifications, or
-      for any such Derivative Works as a whole, provided Your use,
-      reproduction, and distribution of the Work otherwise complies with
-      the conditions stated in this License.
-
-   5. Submission of Contributions. Unless You explicitly state otherwise,
-      any Contribution intentionally submitted for inclusion in the Work
-      by You to the Licensor shall be under the terms and conditions of
-      this License, without any additional terms or conditions.
-      Notwithstanding the above, nothing herein shall supersede or modify
-      the terms of any separate license agreement you may have executed
-      with Licensor regarding such Contributions.
-
-   6. Trademarks. This License does not grant permission to use the trade
-      names, trademarks, service marks, or product names of the Licensor,
-      except as required for reasonable and customary use in describing the
-      origin of the Work and reproducing the content of the NOTICE file.
-
-   7. Disclaimer of Warranty. Unless required by applicable law or
-      agreed to in writing, Licensor provides the Work (and each
-      Contributor provides its Contributions) on an "AS IS" BASIS,
-      WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or
-      implied, including, without limitation, any warranties or conditions
-      of TITLE, NON-INFRINGEMENT, MERCHANTABILITY, or FITNESS FOR A
-      PARTICULAR PURPOSE. You are solely responsible for determining the
-      appropriateness of using or redistributing the Work and assume any
-      risks associated with Your exercise of permissions under this License.
-
-   8. Limitation of Liability. In no event and under no legal theory,
-      whether in tort (including negligence), contract, or otherwise,
-      unless required by applicable law (such as deliberate and grossly
-      negligent acts) or agreed to in writing, shall any Contributor be
-      liable to You for damages, including any direct, indirect, special,
-      incidental, or consequential damages of any character arising as a
-      result of this License or out of the use or inability to use the
-      Work (including but not limited to damages for loss of goodwill,
-      work stoppage, computer failure or malfunction, or any and all
-      other commercial damages or losses), even if such Contributor
-      has been advised of the possibility of such damages.
-
-   9. Accepting Support, Warranty or Additional Liability. While redistributing
-      the Work or Derivative Works thereof, You may choose to offer,
-      and charge a fee for, acceptance of support, warranty, indemnity,
-      or other liability obligations and/or rights consistent with this
-      License. However, in accepting such obligations, You may act only
-      on Your own behalf and on Your sole responsibility, not on behalf
-      of any other Contributor, and only if You agree to indemnify,
-      defend, and hold each Contributor harmless for any liability
-      incurred by, or claims asserted against, such Contributor by reason
-      of your accepting any such warranty or additional liability.
-
-   END OF TERMS AND CONDITIONS
-
-   APPENDIX: How to apply the Apache License to your work.
-
-      To apply the Apache License to your work, attach the following
-      boilerplate notice, with the fields enclosed by brackets "[]"
-      replaced with your own identifying information. (Don't include
-      the brackets!)  The text should be enclosed in the appropriate
-      comment syntax for the file format. We also recommend that a
-      file or class name and description of purpose be included on the
-      same "page" as the copyright notice for easier identification within
-      third-party archives.
-
-   Copyright 2025 Learnmore_Smart
-
-   Licensed under the Apache License, Version 2.0 (the "License");
-   you may not use this file except in compliance with the License.
-   You may obtain a copy of the License at
-
-       http://www.apache.org/licenses/LICENSE-2.0
-
-   Unless required by applicable law or agreed to in writing, software
-   distributed under the License is distributed on an "AS IS" BASIS,
-   WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
-   See the License for the specific language governing permissions and
-   limitations under the License.
+3. DISCLAIMER.
+   THE WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS
+   OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+   MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
+   IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
+   CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT,
+   TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE WORK
+   OR THE USE OR OTHER DEALINGS IN THE WORK.

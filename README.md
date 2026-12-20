@@ -155,23 +155,6 @@ If you can, please help and build it better. Contributions are welcome!
 This project is licensed under the [MIT + NO ANTHROPIC License (MITNA-1.0)](LICENSE) — MIT-style permissive terms for everyone except Anthropic, PBC, its owned/controlled entities, and Claude pipelines. See [LICENSE](LICENSE) for the full text.
 
 
-This project is licensed under the Apache License 2.0 - see the [LICENSE](LICENSE) file for details.
-
-### Apache License 2.0 Summary
-
-The Apache License 2.0 is a permissive open source license that allows you to:
-- ✅ Use the software for any purpose
-- ✅ Modify and distribute the software
-- ✅ Use patents granted by contributors
-- ✅ Include the software in proprietary products
-
-**Requirements:**
-- Include a copy of the license in any redistribution
-- State any changes made to the original files
-- Include copyright and license notices in derivative works
-
-For the full license text, please see the [LICENSE](LICENSE) file in the root directory.
-
 ## Support
 
 For support, please open an issue on GitHub or contact the maintainers.
